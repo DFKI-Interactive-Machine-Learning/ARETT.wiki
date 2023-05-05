@@ -1,6 +1,6 @@
 # Setup
 
-1. ARETT requires the [Mixed Reality Toolkit](https://github.com/microsoft/MixedRealityToolkit-Unity/) (tested version: [v2.5.4](https://github.com/microsoft/MixedRealityToolkit-Unity/releases/tag/v2.5.4)) to support eye tracking on the Microsoft HoloLens 2. Therefore, add the MRTK to the project and configure it for the HoloLens 2 before adding ARETT.
+1. ARETT requires the [Mixed Reality Toolkit](https://github.com/microsoft/MixedRealityToolkit-Unity/) (tested version: [v2.8.3](https://github.com/microsoft/MixedRealityToolkit-Unity/releases/tag/v2.8.3)) to support eye tracking on the Microsoft HoloLens 2. Therefore, add the MRTK to the project and configure it for the HoloLens 2 before adding ARETT.
 
 **Note:** The MRTK is only needed for data access on the HoloLens 2. If a custom data access layer is being used ARETT can be added without MRTK. However, this might require some modifications to the default prefab.
 
